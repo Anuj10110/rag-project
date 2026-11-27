@@ -1,0 +1,93 @@
+
+JAVA PROGRAMMING
+
+Java is a high-level, object-oriented programming language.
+It is platform-independent because Java code is compiled into
+bytecode, which runs on the Java Virtual Machine (JVM).
+
+JDK, JRE AND JVM
+
+JVM stands for Java Virtual Machine. It executes Java bytecode.
+JRE stands for Java Runtime Environment. It contains the JVM
+and libraries required to run Java applications.
+JDK stands for Java Development Kit. It includes the JRE
+and development tools such as the Java compiler.
+
+CLASSES AND OBJECTS
+
+A class is a blueprint used to create objects.
+An object is an instance of a class. Objects have state
+(attributes) and behaviour (methods).
+
+INHERITANCE
+
+Inheritance allows one class to acquire properties and
+methods from another class. The extends keyword is used
+for class inheritance in Java.
+It promotes code reuse.
+
+POLYMORPHISM
+
+Polymorphism means one interface or method name can have
+different behaviours.
+Method overloading occurs when methods have the same name
+but different parameter lists.
+Method overriding occurs when a subclass provides its own
+implementation of an inherited method.
+
+ENCAPSULATION
+
+Encapsulation means bundling data and methods together
+and controlling access to an object's data.
+Java uses access modifiers such as private, protected,
+and public to control access.
+Getters and setters are commonly used to access private fields.
+
+ABSTRACTION
+
+Abstraction hides implementation details and exposes
+essential functionality.
+Java supports abstraction through abstract classes
+and interfaces.
+
+INTERFACES
+
+An interface defines a contract that implementing classes
+must follow. A class uses the implements keyword to
+implement an interface.
+
+EXCEPTION HANDLING
+
+Exception handling manages runtime problems.
+Java uses try, catch, finally, throw, and throws.
+A try block contains code that may cause an exception.
+A catch block handles an exception.
+A finally block normally executes whether an exception
+occurs or not.
+
+ARRAYS
+
+An array stores multiple values of the same data type.
+Array indexing starts at zero.
+The array length is available through the length property.
+
+STRINGS
+
+String objects represent sequences of characters.
+Strings in Java are immutable, meaning their values
+cannot be changed after creation.
+StringBuilder can be used when a mutable string is needed.
+
+COLLECTIONS
+
+The Java Collections Framework provides data structures
+such as ArrayList, LinkedList, HashSet, and HashMap.
+ArrayList stores ordered elements and allows duplicates.
+HashSet stores unique elements.
+HashMap stores key-value pairs.
+
+MULTITHREADING
+
+Multithreading allows multiple threads to execute
+concurrently. Threads can be created by extending the
+Thread class or implementing the Runnable interface.

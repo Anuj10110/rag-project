@@ -1,0 +1,74 @@
+
+DATABASE MANAGEMENT SYSTEMS
+
+A Database Management System (DBMS) is software used to
+store, organize, retrieve, and manage data.
+
+RELATIONAL DATABASE
+
+A relational database stores data in tables.
+A table consists of rows and columns.
+A row represents a record and a column represents an attribute.
+
+PRIMARY KEY
+
+A primary key uniquely identifies each row in a table.
+It must contain unique, non-null values.
+
+FOREIGN KEY
+
+A foreign key is a column or group of columns that refers
+to a key in another table. It helps maintain referential integrity.
+
+SQL
+
+SQL stands for Structured Query Language.
+It is used to create, retrieve, update, and delete data.
+
+SQL COMMAND CATEGORIES
+
+DDL includes CREATE, ALTER, and DROP.
+DML includes INSERT, UPDATE, and DELETE.
+DQL includes SELECT.
+DCL includes GRANT and REVOKE.
+TCL includes COMMIT and ROLLBACK.
+
+JOINS
+
+INNER JOIN returns matching rows from both tables.
+LEFT JOIN returns all rows from the left table and
+matching rows from the right table.
+RIGHT JOIN returns all rows from the right table and
+matching rows from the left table.
+FULL OUTER JOIN returns matching and non-matching rows
+from both tables.
+
+NORMALIZATION
+
+Normalization organizes database tables to reduce
+redundancy and avoid modification anomalies.
+First Normal Form requires atomic values.
+Second Normal Form requires 1NF and no partial dependency
+on a candidate key.
+Third Normal Form requires 2NF and no transitive dependency
+of non-key attributes on candidate keys.
+
+ACID PROPERTIES
+
+Atomicity means a transaction is all-or-nothing.
+Consistency means a transaction preserves database rules.
+Isolation means concurrent transactions do not interfere
+incorrectly with one another.
+Durability means committed changes persist.
+
+INDEXING
+
+An index is a data structure that can speed up data retrieval.
+Indexes can improve read performance but require storage
+and can add overhead to insertions, updates, and deletions.
+
+TRANSACTIONS
+
+A transaction is a logical unit of database work.
+COMMIT saves transaction changes.
+ROLLBACK undoes uncommitted changes.

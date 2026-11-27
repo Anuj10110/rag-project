@@ -1,0 +1,54 @@
+
+PYTHON PROGRAMMING
+
+Python is a high-level, interpreted, general-purpose
+programming language. It is known for readable syntax.
+
+VARIABLES AND DATA TYPES
+
+Variables store data values. Python supports integers,
+floats, strings, booleans, lists, tuples, sets, and dictionaries.
+
+CONDITIONAL STATEMENTS
+
+if, elif, and else are used to execute code based on conditions.
+
+LOOPS
+
+for loops iterate over sequences.
+while loops repeat as long as a condition is true.
+break exits a loop and continue skips to the next iteration.
+
+FUNCTIONS
+
+Functions are reusable blocks of code defined using def.
+Functions can accept parameters and return values using return.
+Lambda expressions create small anonymous functions.
+
+LISTS AND TUPLES
+
+Lists are ordered and mutable collections.
+Tuples are ordered and immutable collections.
+Both can store multiple values.
+
+DICTIONARIES AND SETS
+
+Dictionaries store key-value pairs.
+Sets store unique elements and do not guarantee positional order.
+
+OBJECT-ORIENTED PROGRAMMING
+
+Classes define the structure and behaviour of objects.
+Objects are instances of classes.
+Python supports inheritance, encapsulation, and polymorphism.
+
+EXCEPTION HANDLING
+
+try and except are used to handle exceptions.
+finally can be used for cleanup code.
+raise is used to explicitly raise an exception.
+
+MODULES
+
+A module is a Python file containing reusable code.
+The import statement makes modules available in another file.
